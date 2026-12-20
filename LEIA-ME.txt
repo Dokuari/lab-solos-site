@@ -1,4 +1,4 @@
-LAB SOLOS - SITE ESTATICO
+LAB SOLOS - SITE ESTATICO (dokuari.github.io/lab-solos-site/)
 =========================
 Sem build, sem dependencias, sem JavaScript. Basta publicar estes arquivos na raiz.
 
@@ -9,7 +9,7 @@ ARQUIVOS NA RAIZ DO REPOSITORIO (todos):
   favicon.svg
   robots.txt
   sitemap.xml
-  CNAME            (so se usar dominio proprio no GitHub Pages)
+  
   .nojekyll        (arquivo vazio, evita processamento do Jekyll)
 
 COMANDO DE BUILD: nenhum. (Netlify/Cloudflare Pages: build command vazio, publish directory = /)
