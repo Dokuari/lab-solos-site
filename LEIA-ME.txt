@@ -31,3 +31,10 @@ DEPOIS DE PUBLICAR:
   - Teste o link de compartilhamento em https://developers.facebook.com/tools/debug/ (imagem do preview).
   - Envie o sitemap no Google Search Console.
   - Se mudar precos, edite index.html (secao id="preco") e o JSON-LD no topo (lowPrice/highPrice).
+
+
+COMO ATIVAR O BOTAO DE DOWNLOAD (quando o APK novo estiver testado na Release):
+  Em index.html ha 2 botoes: <span class="btn ... dl-off" ... data-dl="off">Download em breve ...</span>
+  Troque cada um por:  <a class="btn" href="LINK-DO-APK" download>Baixar o app e testar 3 dias gratis</a>   (no segundo use class="btn big")
+  LINK-DO-APK = https://github.com/dokuari/NOME-DO-REPOSITORIO-DO-APP/releases/latest/download/LabSolos.apk
+  Ate la o site mostra "Download em breve" e nao aponta para arquivo nenhum.

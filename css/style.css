@@ -89,3 +89,5 @@ footer b{color:var(--ink)}
 .bd{font-style:normal;font-size:11px;font-weight:800;padding:2px 8px;border-radius:99px;background:var(--amber);color:#2b1a00;align-self:flex-start}
 .bd.v{background:var(--teal);color:#fff}
 .free .btn.big{margin-top:10px}
+
+.btn.dl-off{background:#7a8a8f;cursor:not-allowed;opacity:.85}
