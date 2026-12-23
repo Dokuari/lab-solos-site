@@ -1,6 +1,6 @@
 LAB SOLOS - SITE ESTATICO (dokuari.github.io/lab-solos-site/)
 =========================
-Sem build, sem dependencias, sem JavaScript. Basta publicar estes arquivos na raiz.
+Sem build e sem dependencias (so um JavaScript pequeno, dentro do index.html, para os campos de nome/CPF). Basta publicar estes arquivos na raiz.
 
 ARQUIVOS NA RAIZ DO REPOSITORIO (todos):
   index.html
@@ -38,3 +38,26 @@ COMO ATIVAR O BOTAO DE DOWNLOAD (quando o APK novo estiver testado na Release):
   Troque cada um por:  <a class="btn" href="LINK-DO-APK" download>Baixar o app e testar 3 dias gratis</a>   (no segundo use class="btn big")
   LINK-DO-APK = https://github.com/dokuari/NOME-DO-REPOSITORIO-DO-APP/releases/latest/download/LabSolos.apk
   Ate la o site mostra "Download em breve" e nao aponta para arquivo nenhum.
+
+V8 - aviso de entrega do guia pela DM do Instagram @labso_los.
+V7 - botao do guia aponta para o link do Mercado Pago (R$ 30).
+
+V9 - TRES GUIAS EM PDF (R$ 30 cada) - secao id="guias" no index.html
+  O que mudou:
+  - A secao do guia unico virou "Guias em PDF": 3 cartoes (Laboratorio 48 pag., Terraplanagem 42 pag., Topografia 45 pag.).
+  - Cada cartao tem banner, resumo, preco, campos "Nome completo" e "CPF" (mascara 000.000.000-00 e validacao dos digitos no navegador).
+  - O botao so libera com nome completo e CPF validos; senao aparece aviso curto abaixo dos campos.
+  - Ao comprar: abre o link do Mercado Pago e mostra a mensagem pronta para a DM do @labso_los, com botao Copiar.
+  - Nenhum dado e enviado nem guardado: tudo roda no navegador. Nenhum PDF fica no site (entrega manual pela DM).
+  - JSON-LD: tres produtos a R$ 30 (o do app foi mantido, sem mudanca). Meta tags atualizadas.
+  - App, teste gratis de 3 dias, botoes de download do labsolos.apk, planos e precos: sem mudanca.
+
+  ONDE TROCAR OS LINKS DE PAGAMENTO (index.html, procure por "TROCAR AQUI"):
+  - Guia de Laboratorio: ja usa https://mpago.la/17TLEr7
+  - Guia de Terraplanagem: usa o mesmo link por enquanto. Troque o valor de data-pay="..." do cartao.
+  - Guia de Topografia: idem, troque o data-pay="..." do cartao.
+  (Cada cartao e <article class="gcard" ... data-pay="LINK">.)
+
+  BANNERS: img/banner-laboratorio.jpg, img/banner-terraplanagem.jpg, img/banner-topografia.jpg sao os banners finais enviados por voce.
+  Para trocar, salve outro com o mesmo nome na pasta img/ (qualquer proporcao).
+  Mensagem da DM: "Oi! Comprei o <guia>. Nome: <nome>. CPF: <cpf>. Segue o comprovante."
