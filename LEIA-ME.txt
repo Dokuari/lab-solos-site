@@ -97,3 +97,9 @@ V14 - TOPOGRAF LAB 1.4 PARA BAIXAR (topograflab.apk e botao no index.html)
   - Mesmo pacote (br.labsolos.topograflab) e mesma assinatura: instala por cima, sem perder os dados.
   - Botao do Topograf Lab: "Baixar a versao 1.4 e testar 3 dias gratis". Endereco do arquivo: sem mudanca.
   - Precos, teste de 3 dias, WhatsApp, links de pagamento, Lab Solos, Concret Lab e guias: sem mudanca.
+
+V15 - TOPOGRAF LAB 1.5 PARA BAIXAR (topograflab.apk e botao no index.html)
+  - topograflab.apk agora e a versao 1.5.12 = Release v12 do topograf-lab-v (antes: 1.4.10, Release v10).
+  - Mesmo pacote (br.labsolos.topograflab) e mesma assinatura: instala por cima, sem perder os dados.
+  - Botao do Topograf Lab: "Baixar a versao 1.5 e testar 3 dias gratis". Endereco do arquivo: sem mudanca.
+  - Precos, teste de 3 dias, WhatsApp, links de pagamento, Lab Solos, Concret Lab e guias: sem mudanca.
