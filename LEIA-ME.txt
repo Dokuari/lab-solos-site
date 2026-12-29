@@ -78,3 +78,9 @@ V10 - CONCRET LAB E TOPOGRAF LAB - secao id="outros-apps" no index.html
 V11 - LAYOUT MAIS COMPACTO (css/style.css)
   - Menos espaco entre secoes e cartoes. As telas do app ficam menores, ao lado do texto.
   - Textos, precos, links, downloads e guias: sem mudanca.
+
+V12 - EXPLICACAO DETALHADA DOS TRES APPS (index.html e css/style.css)
+  - Lab Solos (quadro "Lab Solos em detalhe"), Concret Lab e Topograf Lab: para quem serve e todas as funcoes, em listas que abrem ao tocar.
+  - Topograf Lab: quadro "Solos: aba Sondagem", sempre aberto.
+  - As funcoes foram conferidas nos apps que estao para baixar no site (Lab Solos v15; os outros dois, 1.1.3).
+  - Precos, teste de 3 dias, WhatsApp, downloads, links de pagamento e guias: sem mudanca.
