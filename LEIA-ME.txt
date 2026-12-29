@@ -61,3 +61,16 @@ V9 - TRES GUIAS EM PDF (R$ 30 cada) - secao id="guias" no index.html
   BANNERS: img/banner-laboratorio.jpg, img/banner-terraplanagem.jpg, img/banner-topografia.jpg sao os banners finais enviados por voce.
   Para trocar, salve outro com o mesmo nome na pasta img/ (qualquer proporcao).
   Mensagem da DM: "Oi! Comprei o <guia>. Nome: <nome>. CPF: <cpf>. Segue o comprovante."
+
+
+V10 - CONCRET LAB E TOPOGRAF LAB - secao id="outros-apps" no index.html
+  - Um cartao para cada app: capa, resumo, R$ 200 por ano, teste gratis de 3 dias e WhatsApp (87) 98101-3349.
+  - Capas: img/capa-concretlab.jpg e img/capa-topograflab.jpg.
+  - Lab Solos (precos, teste, download) e guias: sem mudanca.
+
+  COMO ATIVAR O DOWNLOAD DE CADA APP:
+  1. Ponha na raiz o APK do Release do app, com o nome concretlab.apk ou topograflab.apk.
+     (Os repositorios dos apps sao privados: link direto para o Release da erro 404 para o cliente.)
+  2. Troque <span class="btn big dl-off" ... data-dl="concretlab">Download em breve</span>
+     por    <a class="btn big" href="concretlab.apk" download>Baixar e testar 3 dias gratis</a>
+     e faca o mesmo com topograflab.
