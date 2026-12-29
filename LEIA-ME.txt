@@ -74,3 +74,7 @@ V10 - CONCRET LAB E TOPOGRAF LAB - secao id="outros-apps" no index.html
   Para atualizar: troque o arquivo pelo APK do Release novo, com o mesmo nome e a mesma assinatura.
   Use sempre o Release v3 ou mais novo (nunca o v1).
   (Os repositorios dos apps sao privados: link direto para o Release da erro 404 para o cliente.)
+
+V11 - LAYOUT MAIS COMPACTO (css/style.css)
+  - Menos espaco entre secoes e cartoes. As telas do app ficam menores, ao lado do texto.
+  - Textos, precos, links, downloads e guias: sem mudanca.
