@@ -84,3 +84,10 @@ V12 - EXPLICACAO DETALHADA DOS TRES APPS (index.html e css/style.css)
   - Topograf Lab: quadro "Solos: aba Sondagem", sempre aberto.
   - As funcoes foram conferidas nos apps que estao para baixar no site (Lab Solos v15; os outros dois, 1.1.3).
   - Precos, teste de 3 dias, WhatsApp, downloads, links de pagamento e guias: sem mudanca.
+
+V13 - TOPOGRAF LAB 1.3 PARA BAIXAR (topograflab.apk e botao no index.html)
+  - topograflab.apk agora e a versao 1.3.8 = Release v8 do topograf-lab-v (antes: 1.1.3, Release v3).
+  - Mesmo pacote (br.labsolos.topograflab) e mesma assinatura: instala por cima, sem perder os dados.
+  - Botao do Topograf Lab: "Baixar a versao 1.3 e testar 3 dias gratis". Endereco do arquivo: sem mudanca.
+  - Ao trocar o APK de novo, atualize tambem o numero da versao nesse botao.
+  - Precos, teste de 3 dias, WhatsApp, links de pagamento, Lab Solos, Concret Lab e guias: sem mudanca.
