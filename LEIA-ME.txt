@@ -121,3 +121,10 @@ V18 - TEXTO DO CARTAO DO TOPOGRAF LAB (so index.html)
   - Quadro "Cubamento em abas e 4D": agora diz seis abas (entrou "Area x altura"), como na versao 1.7.
   - Entrou o contorno automatico por pontos CERCA ou JAZIDA e a escolha dos cantos por toque.
   - APKs, precos, teste de 3 dias, WhatsApp, links de pagamento, Lab Solos, Concret Lab e guias: sem mudanca.
+
+V19 - TOPOGRAF LAB 1.8 PARA BAIXAR (topograflab.apk, botao e cartao no index.html)
+  - topograflab.apk agora e a versao 1.8.19 = Release v19 do topograf-lab-v (antes: 1.7.17, Release v17).
+  - Mesmo pacote (br.labsolos.topograflab) e mesma assinatura: instala por cima, sem perder os dados.
+  - Botao do Topograf Lab: "Baixar a versao 1.8 e testar 3 dias gratis". Endereco do arquivo: sem mudanca.
+  - Quadro "Cubamento em abas e 4D": entrou a profundidade definida pelo usuario (unica ou por ponto; ponto mais baixo so como sugestao), o fundo do 3D no contorno e o 4D com o contorno escolhido.
+  - Precos, teste de 3 dias, WhatsApp, links de pagamento, Lab Solos, Concret Lab e guias: sem mudanca.
