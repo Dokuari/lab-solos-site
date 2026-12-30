@@ -116,3 +116,8 @@ V17 - TOPOGRAF LAB 1.7 PARA BAIXAR (topograflab.apk e botao no index.html)
   - Mesmo pacote (br.labsolos.topograflab) e mesma assinatura: instala por cima, sem perder os dados.
   - Botao do Topograf Lab: "Baixar a versao 1.7 e testar 3 dias gratis". Endereco do arquivo: sem mudanca.
   - Precos, teste de 3 dias, WhatsApp, links de pagamento, Lab Solos, Concret Lab e guias: sem mudanca.
+
+V18 - TEXTO DO CARTAO DO TOPOGRAF LAB (so index.html)
+  - Quadro "Cubamento em abas e 4D": agora diz seis abas (entrou "Area x altura"), como na versao 1.7.
+  - Entrou o contorno automatico por pontos CERCA ou JAZIDA e a escolha dos cantos por toque.
+  - APKs, precos, teste de 3 dias, WhatsApp, links de pagamento, Lab Solos, Concret Lab e guias: sem mudanca.
